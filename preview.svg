@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 460" width="1120" height="460" font-family="DejaVu Sans, sans-serif">
+<title>Knight Route sample board with legal moves</title>
+<rect x="0" y="0" width="1120" height="460" fill="#221c3a" rx="22"/>
+<defs>
+      <symbol id="horse" viewBox="0 0 64 64">
+        <path fill="#312455" stroke="#1b1434" stroke-linejoin="round" stroke-width="3" d="M11 57v-6h4q1-9 12-17l-11 5-8-8 11-14 6-3-2-10 12 7q22 3 20 39l3 1v6z"/>
+        <path d="M29 18 14 31l3 3 11-5 8-9q4 11-4 17l-9 10h20q3-31-14-29" fill="#635096"/>
+        <path d="M18 50h32M34 13q12 6 13 24" fill="none" stroke="#c0a9ff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="25" cy="23" r="2.7" fill="#fff"/>
+      </symbol>
+      <symbol id="gem" viewBox="0 0 64 64">
+        <path d="M32 5 54 27 32 58 10 27Z" fill="#ffb725" stroke="#8d470b" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M32 8 23 27 12 27ZM32 8 43 27H23" fill="#ffed89"/>
+        <path d="M32 55 43 27H52L32 55 23 27H12Z" fill="#eb7620"/>
+        <path d="M5 6 8 12 14 15 8 18 5 24 2 18 -4 15 2 12Z" transform="translate(6 -3)" fill="white"/>
+      </symbol>
+      <symbol id="rock" viewBox="0 0 64 64">
+        <path d="M4 44 16 20 38 13 55 27 61 49 23 55Z" fill="#625f7d" stroke="#423e61" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M6 43 18 22 38 15 29 33Z" fill="#ada7c6"/>
+<path d="M38 15 29 33 54 28Z" fill="#8986aa"/>
+        <path d="M29 33 24 53 59 48 54 28Z" fill="#504c6e"/>
+      </symbol>
+      <symbol id="flag" viewBox="0 0 64 64">
+        <ellipse cx="29" cy="55" rx="19" ry="4.5" fill="#332259" opacity=".45"/>
+        <path d="M22 10Q33 3 41 10T58 9L52 32Q43 38 35 31T22 32" fill="#fa5071" stroke="#992044" stroke-width="3"/>
+        <path d="M22 7v48" stroke="#38264d" stroke-width="5" stroke-linecap="round"/>
+        <path d="M29 14q5-3 10 2" stroke="#ffb4bf" stroke-width="4" fill="none"/>
+      </symbol>
+    </defs>
+<text x="62" y="86" font-size="19" fill="#ffce63" font-weight="700" >✦   K N I G H T    R O U T E</text>
+<text x="59" y="190" font-size="72" fill="#fff" font-weight="700" font-family="DejaVu Serif">Two gems.</text>
+<text x="59" y="271" font-size="72" fill="#d9bfff" font-weight="700" font-family="DejaVu Serif" font-style="italic">One knight.</text>
+<text x="65" y="360" font-size="23" fill="#cbc0e3" font-weight="500" >Puzzle #20261222</text>
+<text x="65" y="400" font-size="23" fill="#fff" font-weight="700" >Shortest route  ·  10 jumps</text>
+<rect x="626" y="24" width="412" height="412" fill="#655389" rx="14"/>
+<rect x="636" y="34" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="692" y="34" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="748" y="34" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="804" y="34" width="56" height="56" fill="#a89bcd" rx="0"/>
+<use x="809" y="39" width="46" height="46" xlink:href="#rock"/>
+<rect x="860" y="34" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="865" y="39" width="46" height="46" xlink:href="#gem"/>
+<rect x="916" y="34" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="972" y="34" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="636" y="90" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="692" y="90" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="748" y="90" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="804" y="90" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="860" y="90" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="916" y="90" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="972" y="90" width="56" height="56" fill="#a89bcd" rx="0"/>
+<use x="977" y="95" width="46" height="46" xlink:href="#rock"/>
+<rect x="636" y="146" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<circle cx="664" cy="174" r="6" fill="#694b91" stroke="#694b91" stroke-width="2"/>
+<rect x="692" y="146" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="748" y="146" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="753" y="151" width="46" height="46" xlink:href="#rock"/>
+<rect x="804" y="146" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="860" y="146" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="916" y="146" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="972" y="146" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="636" y="202" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="692" y="202" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="748" y="202" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="804" y="202" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<circle cx="832" cy="230" r="6" fill="#694b91" stroke="#694b91" stroke-width="2"/>
+<rect x="860" y="202" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="916" y="202" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="972" y="202" width="56" height="56" fill="#a89bcd" rx="0"/>
+<use x="977" y="207" width="46" height="46" xlink:href="#rock"/>
+<rect x="636" y="258" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="641" y="263" width="46" height="46" xlink:href="#rock"/>
+<rect x="692" y="258" width="56" height="56" fill="#ffcf72" rx="0"/>
+<use x="697" y="263" width="46" height="46" xlink:href="#horse"/>
+<rect x="748" y="258" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="804" y="258" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="860" y="258" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="916" y="258" width="56" height="56" fill="#a89bcd" rx="0"/>
+<use x="921" y="263" width="46" height="46" xlink:href="#rock"/>
+<rect x="972" y="258" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="636" y="314" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="692" y="314" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="697" y="319" width="46" height="46" xlink:href="#gem"/>
+<rect x="748" y="314" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="804" y="314" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<circle cx="832" cy="342" r="6" fill="#694b91" stroke="#694b91" stroke-width="2"/>
+<rect x="860" y="314" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="916" y="314" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="972" y="314" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="636" y="370" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="641" y="375" width="46" height="46" xlink:href="#rock"/>
+<rect x="692" y="370" width="56" height="56" fill="#a89bcd" rx="0"/>
+<use x="697" y="375" width="46" height="46" xlink:href="#flag"/>
+<rect x="748" y="370" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<use x="753" y="375" width="46" height="46" xlink:href="#rock"/>
+<rect x="804" y="370" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="860" y="370" width="56" height="56" fill="#e9e2fa" rx="0"/>
+<rect x="916" y="370" width="56" height="56" fill="#a89bcd" rx="0"/>
+<rect x="972" y="370" width="56" height="56" fill="#e9e2fa" rx="0"/>
+</svg>

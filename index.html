@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Knight Route · Daily puzzle</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="puzzle.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="horse" viewBox="0 0 64 64">
+        <path fill="#312455" stroke="#1b1434" stroke-linejoin="round" stroke-width="3" d="M11 57v-6h4q1-9 12-17l-11 5-8-8 11-14 6-3-2-10 12 7q22 3 20 39l3 1v6z"/>
+        <path d="M29 18 14 31l3 3 11-5 8-9q4 11-4 17l-9 10h20q3-31-14-29" fill="#635096"/>
+        <path d="M18 50h32M34 13q12 6 13 24" fill="none" stroke="#c0a9ff" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="25" cy="23" r="2.7" fill="#fff"/>
+      </symbol>
+      <symbol id="gem" viewBox="0 0 64 64">
+        <path d="M32 5 54 27 32 58 10 27Z" fill="#ffb725" stroke="#8d470b" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M32 8 23 27 12 27ZM32 8 43 27H23" fill="#ffed89"/>
+        <path d="M32 55 43 27H52L32 55 23 27H12Z" fill="#eb7620"/>
+        <path d="M5 6 8 12 14 15 8 18 5 24 2 18 -4 15 2 12Z" transform="translate(6 -3)" fill="white"/>
+      </symbol>
+      <symbol id="rock" viewBox="0 0 64 64">
+        <path d="M4 44 16 20 38 13 55 27 61 49 23 55Z" fill="#625f7d" stroke="#423e61" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M6 43 18 22 38 15 29 33Z" fill="#ada7c6"/><path d="M38 15 29 33 54 28Z" fill="#8986aa"/>
+        <path d="M29 33 24 53 59 48 54 28Z" fill="#504c6e"/>
+      </symbol>
+      <symbol id="flag" viewBox="0 0 64 64">
+        <ellipse cx="29" cy="55" rx="19" ry="4.5" fill="#332259" opacity=".45"/>
+        <path d="M22 10Q33 3 41 10T58 9L52 32Q43 38 35 31T22 32" fill="#fa5071" stroke="#992044" stroke-width="3"/>
+        <path d="M22 7v48" stroke="#38264d" stroke-width="5" stroke-linecap="round"/>
+        <path d="M29 14q5-3 10 2" stroke="#ffb4bf" stroke-width="4" fill="none"/>
+      </symbol>
+    </defs>
+  </svg>
+  <header>
+    <div><span class="sigil">✦</span> Knight Route</div>
+    <nav aria-label="Puzzle mode"><button id="daily">Daily</button><button id="random">Shuffle ↗</button></nav>
+  </header>
+  <main>
+    <section id="board" aria-label="Chess board"></section>
+    <section class="info">
+      <p class="tag" id="tag"></p>
+      <h1>Two gems.<br><em>One knight.</em></h1>
+      <p>Jump in an L, two squares then one across. Collect both gems and land on the flag. You can jump over rocks.</p>
+      <div id="stats">
+        <div>Moves<b id="count">0</b></div>
+        <div>Shortest<b id="par"></b></div>
+        <div>Gems<b id="gems"></b></div>
+      </div>
+      <div class="actions">
+        <button id="hint">✦ Hint</button><button id="undo">↶ Undo</button><button id="reset">Restart</button>
+      </div>
+      <p id="message" role="status"></p>
+      <div class="footer"><span id="best"></span><button id="share">Copy puzzle</button></div>
+    </section>
+  </main>
+</body>
+</html>
